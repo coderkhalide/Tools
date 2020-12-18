@@ -2,8 +2,8 @@
   "name": "agora-webrtc-precall-test",
   "version": "0.2.0",
   "scripts": {
-    "dev": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "dev": "node init && vue-cli-service serve",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {

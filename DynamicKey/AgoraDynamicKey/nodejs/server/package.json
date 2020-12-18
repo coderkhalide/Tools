@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "dependencies": {
     "agora-access-token": "^2.0.1",
